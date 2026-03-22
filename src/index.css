@@ -1,4 +1,4 @@
-body {
+/* body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -10,4 +10,223 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+} */
+
+.header{
+    height: 100px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+    background-color:  orange;
+}
+.nav-items{
+    padding: 0 100px;
+
+}
+.nav-items > ul{
+    display: flex;
+}
+
+.nav-items > ul > li {
+    /* font-size: 24px; */
+    padding: 25px;
+    margin: 5px;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.logo{
+    width: 100px;
+    padding: 0 100px;
+}
+
+.res-search{
+   margin: 10px ;
+   display: flex;
+   gap: 10px;
+}
+.res-cards{
+    white-space: normal;
+  overflow-wrap: break-word; /* or word-wrap: break-word; */
+  /* overflow: hidden; */
+  /* text-overflow: ellipsis; */
+    padding: 5px;
+    margin: 5px;
+
+    width: 200px;
+    height: 450px;
+    background-color: #f0f0f0;
+}
+
+.res-cards:hover{
+    border: 1px solid black;
+}
+.body-Container{
+   
+    
+}
+
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 70px;
+    
+}
+.food-img{
+    
+    height: 150px;
+    width: 100%;
+}
+
+.simmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.simmer-card{
+    height: 350px;
+    width: 200px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid black;
+}
+
+.loginbtn{
+    padding: 0 10px;
+    cursor: pointer;
+}
+.l{
+    /* height: 30px;
+    width: 100px; */
+    font-weight: bold;
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.footer-container{
+  height: 50px;
+  width: 100%;
+  border: 1px solid black;
+  top: 100%;
+  /* bottom: 0px; */
+  position: sticky;
+  background-color: #f0f0f0;
+}
+
+.welcome{
+    height: 700px;
+    width: 100%;
+    background-color: #5f9ea0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome-container{
+  height: 400px;
+  width: 500px;
+  
+}
+
+
+.about{
+    height: 700px;
+    background-color:#f0f8ff ;
+}
+.contact{
+    height: 700px;
+    background-color:#5f9ea0 ;
+}
+
+/* Base styles (your existing styles) */
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .header {
+    padding: 0 20px;
+  }
+  .nav-items {
+    padding: 0 20px;
+  }
+  .nav-items > ul > li {
+    padding: 15px 10px;
+    font-size: 18px;
+  }
+  .logo {
+    padding: 0 20px;
+    width: 80px;
+  }
+  .res-cards, .simmer-card {
+    width: 180px;
+    height: auto;
+  }
+  .res-container {
+    margin-left: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  .nav-items > ul {
+    flex-direction: column;
+    padding: 0;
+  }
+  .nav-items > ul > li {
+    padding: 10px 0;
+    margin: 0;
+    text-align: center;
+  }
+  .logo {
+    padding: 10px 0;
+    width: 60px;
+    margin: 0 auto;
+  }
+  .res-container, .simmer-container {
+    justify-content: center;
+    margin-left: 0;
+  }
+  .res-cards, .simmer-card {
+    width: 90%;
+    max-width: 300px;
+    height: auto;
+    margin: 10px 0;
+  }
+  .res-search {
+    flex-direction: column;
+    gap: 5px;
+    margin: 10px 0;
+  }
+  .footer-container {
+    position: static;
+    height: auto;
+    padding: 10px 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-items > ul > li {
+    font-size: 16px;
+  }
+  .loginbtn {
+    padding: 0 5px;
+  }
+  .logo {
+    width: 50px;
+  }
+  .res-cards, .simmer-card {
+    width: 100%;
+    margin: 5px 0;
+  }
 }

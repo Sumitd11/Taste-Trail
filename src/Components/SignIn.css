@@ -1,0 +1,73 @@
+ .si{
+    height: 700px;
+    /* background-color: lightblue; */
+    background-image: url("https://wallpapers.com/images/hd/food-delivery-in-pink-oqi3x301x86i9vwl.jpg");
+}
+
+.in{
+    height: 400px;
+    width: 400px;
+    background-color: transparent ;
+    border: solid gray 1px;
+    border-radius: 15px;
+    margin: 0 auto;
+    position: relative;
+    top: 100px;
+    text-align: center;
+    box-shadow: 5px 10px 12px 10px gray;
+}
+
+.ui{
+    height: 30px;
+    width: 300px;
+    border-radius: 6px;
+}
+.pa{
+    height: 30px;
+    width: 300px;
+    border-radius: 6px;
+}
+.btn{
+     height: 40px;
+     width: 350px;
+     border-radius: 12px;
+     border: none;
+     background-color: dodgerblue ;
+     font-weight: bolder;
+     color: white;
+}
+.btn:hover{
+     height: 40px;
+     width: 350px;
+     border-radius: 12px;
+     border: none;
+     background-color: rgb(11, 118, 225) ;
+     font-weight: bolder;
+     color: white;
+}
+.ca{
+height: 40px;
+     width: 200px;
+     border-radius: 12px;
+     border: none;
+     background-color:  greenyellow;
+     font-weight: bolder;
+     color:white ;
+}
+.ca:hover{
+     height: 40px;
+     width: 200px;
+     border-radius: 12px;
+     border: none;
+     background-color:  rgb(133, 219, 2);
+     font-weight: bolder;
+     color:white ;
+} 
+.error-msg {
+    color: red;
+    height: 20px; /* Reserve space */
+    margin: 0;
+    font-size: 14px;
+}
+
+
